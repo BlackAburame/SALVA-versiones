@@ -31,6 +31,18 @@
       "nombre": "Juan Machahuay",
       "estado": "activa",
       "creada": "2026-11-27"
+    },
+    {
+      "codigo": "HTYU-CESM-RDDP",
+      "nombre": "PC Carlos",
+      "estado": "activa",
+      "creada": "2026-11-28"
+    },
+    {
+      "codigo": "23C3-5BVX-WJLM",
+      "nombre": "Celular Carlos",
+      "estado": "activa",
+      "creada": "2026-11-28"
     }
   ]
 }
