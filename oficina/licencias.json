@@ -4,45 +4,43 @@
   "licencias": [
     {
       "codigo": "TCJA-VLS9-ZPNP",
-      "nombre": "Augusto Jurado",
       "estado": "activa",
       "creada": "2026-11-17"
     },
     {
       "codigo": "GVRS-GK9X-EYNT",
-      "nombre": "Adrian Geldres",
       "estado": "activa",
       "creada": "2026-11-17"
     },
     {
       "codigo": "U3AQ-MAP6-KUKM",
-      "nombre": "Santiago Salaverry",
       "estado": "activa",
       "creada": "2026-11-17"
     },
     {
       "codigo": "FFQ5-KJ6R-3EH4",
-      "nombre": "Alexanders Paucar",
       "estado": "activa",
       "creada": "2026-11-17"
     },
     {
       "codigo": "9TXR-U6TK-TE5T",
-      "nombre": "Juan Machahuay",
       "estado": "activa",
       "creada": "2026-11-27"
     },
     {
       "codigo": "HTYU-CESM-RDDP",
-      "nombre": "PC Carlos",
       "estado": "activa",
       "creada": "2026-11-28"
     },
     {
       "codigo": "23C3-5BVX-WJLM",
-      "nombre": "Celular Carlos",
       "estado": "activa",
       "creada": "2026-11-28"
+    },
+    {
+      "codigo": "ZY93-JWRE-3FME",
+      "estado": "activa",
+      "creada": "2026-12-19"
     }
   ]
 }
